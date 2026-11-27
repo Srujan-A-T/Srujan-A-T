@@ -45,80 +45,34 @@
 ## 🛠️ Languages and Technologies
 ## 🛠️ Languages and Technologies
 
+## 🛠️ Languages and Technologies
+
 <p align="left">
-  <a href="https://www.cprogramming.com/" title="C">
-    <img src="https://skillicons.dev/icons?i=c" width="45" height="45" alt="C"/>
-  </a>
-  <a href="https://isocpp.org/" title="C++">
-    <img src="https://skillicons.dev/icons?i=cpp" width="45" height="45" alt="C++"/>
-  </a>
-  <a href="https://www.python.org/" title="Python">
-    <img src="https://skillicons.dev/icons?i=python" width="45" height="45" alt="Python"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript">
-    <img src="https://skillicons.dev/icons?i=javascript" width="45" height="45" alt="JavaScript"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5">
-    <img src="https://skillicons.dev/icons?i=html" width="45" height="45" alt="HTML5"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3">
-    <img src="https://skillicons.dev/icons?i=css" width="45" height="45" alt="CSS3"/>
-  </a>
-  <a href="https://getbootstrap.com/" title="Bootstrap">
-    <img src="https://skillicons.dev/icons?i=bootstrap" width="45" height="45" alt="Bootstrap"/>
-  </a>
-  <a href="https://tailwindcss.com/" title="Tailwind CSS">
-    <img src="https://skillicons.dev/icons?i=tailwind" width="45" height="45" alt="Tailwind CSS"/>
-  </a>
-  <a href="https://react.dev/" title="React">
-    <img src="https://skillicons.dev/icons?i=react" width="45" height="45" alt="React"/>
-  </a>
-  <a href="https://nodejs.org/" title="Node.js">
-    <img src="https://skillicons.dev/icons?i=nodejs" width="45" height="45" alt="Node.js"/>
-  </a>
-  <a href="https://expressjs.com/" title="Express.js">
-    <img src="https://skillicons.dev/icons?i=express" width="45" height="45" alt="Express.js"/>
-  </a>
-  <a href="https://www.mongodb.com/" title="MongoDB">
-    <img src="https://skillicons.dev/icons?i=mongodb" width="45" height="45" alt="MongoDB"/>
-  </a>
-  <a href="https://www.postgresql.org/" title="PostgreSQL">
-    <img src="https://skillicons.dev/icons?i=postgres" width="45" height="45" alt="PostgreSQL"/>
-  </a>
-  <a href="https://redis.io/" title="Redis">
-    <img src="https://skillicons.dev/icons?i=redis" width="45" height="45" alt="Redis"/>
-  </a>
-  <a href="https://www.docker.com/" title="Docker">
-    <img src="https://skillicons.dev/icons?i=docker" width="45" height="45" alt="Docker"/>
-  </a>
-  <a href="https://git-scm.com/" title="Git">
-    <img src="https://skillicons.dev/icons?i=git" width="45" height="45" alt="Git"/>
-  </a>
-  <a href="https://github.com/" title="GitHub">
-    <img src="https://skillicons.dev/icons?i=github" width="45" height="45" alt="GitHub"/>
-  </a>
-  <a href="https://www.postman.com/" title="Postman">
-    <img src="https://skillicons.dev/icons?i=postman" width="45" height="45" alt="Postman"/>
-  </a>
-  <a href="https://www.figma.com/" title="Figma">
-    <img src="https://skillicons.dev/icons?i=figma" width="45" height="45" alt="Figma"/>
-  </a>
-  <a href="https://firebase.google.com/" title="Firebase">
-    <img src="https://skillicons.dev/icons?i=firebase" width="45" height="45" alt="Firebase"/>
-  </a>
-  <a href="https://flask.palletsprojects.com/" title="Flask">
-    <img src="https://skillicons.dev/icons?i=flask" width="45" height="45" alt="Flask"/>
-  </a>
-  <a href="https://opencv.org/" title="OpenCV">
-    <img src="https://skillicons.dev/icons?i=opencv" width="45" height="45" alt="OpenCV"/>
-  </a>
-  <a href="https://www.mathworks.com/products/matlab.html" title="MATLAB">
-    <img src="https://skillicons.dev/icons?i=matlab" width="45" height="45" alt="MATLAB"/>
-  </a>
-  <a href="https://www.selenium.dev/" title="Selenium">
-    <img src="https://skillicons.dev/icons?i=selenium" width="45" height="45" alt="Selenium"/>
-  </a>
-  
+  <img src="https://img.shields.io/badge/C-00000000?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+  <img src="https://img.shields.io/badge/C++-00000000?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Python-00000000?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-00000000?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-00000000?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-00000000?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Bootstrap-00000000?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
+  <img src="https://img.shields.io/badge/Tailwind-00000000?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/React-00000000?style=for-the-badge&logo=react&logoColor=white" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-00000000?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-00000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/MongoDB-00000000?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-00000000?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Redis-00000000?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/Docker-00000000?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Git-00000000?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-00000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Postman-00000000?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Figma-00000000?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
+  <img src="https://img.shields.io/badge/Firebase-00000000?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/Flask-00000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://img.shields.io/badge/OpenCV-00000000?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/MATLAB-00000000?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
+  <img src="https://img.shields.io/badge/Selenium-00000000?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium"/>
+  <img src="https://img.shields.io/badge/Azure-00000000?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
 </p>
 ## 📊 GitHub Analytics
 
