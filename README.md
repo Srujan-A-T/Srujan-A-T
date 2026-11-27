@@ -3,7 +3,7 @@
 <h3 align="center">Full Stack Developer | Aspiring Software Development Engineer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Full+Stack+Applications;Exploring+AI+%26+Computer+Vision;Learning+DSA+%26+Core+CS;Turning+Ideas+Into+Real+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Full+Stack+Applications;Exploring+AI+to+Solve+Real+World+Problems;Learning+DSA+%26+Core+CS;Turning+Ideas+Into+Real+Projects" alt="Typing SVG" />
 </p>
 
 <p align="center">
