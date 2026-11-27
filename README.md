@@ -118,9 +118,7 @@
   <a href="https://www.selenium.dev/" title="Selenium">
     <img src="https://skillicons.dev/icons?i=selenium" width="45" height="45" alt="Selenium"/>
   </a>
-  <a href="https://azure.microsoft.com/" title="Microsoft Azure">
-    <img src="https://skillicons.dev/icons?i=azure" width="45" height="45" alt="Microsoft Azure"/>
-  </a>
+  
 </p>
 ## 📊 GitHub Analytics
 
