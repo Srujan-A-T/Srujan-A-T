@@ -47,6 +47,8 @@
 
 ## 🛠️ Languages and Technologies
 
+## 🛠️ Languages and Technologies
+
 <p align="left">
   <img src="https://img.shields.io/badge/C-00000000?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
   <img src="https://img.shields.io/badge/C++-00000000?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
