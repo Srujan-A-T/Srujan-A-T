@@ -19,12 +19,11 @@
 - 💻 Passionate about Full Stack Development and problem-solving.
 - 🔭 Currently working on an **AI-powered Railway Track Monitoring System**.
 - 🌱 Currently learning **Docker, DSA, and Core Computer Science concepts**.
-- ☁️ Microsoft Azure AZ-104 Certified.
 - 👯 Open to collaborating on interesting Full Stack and AI projects.
 - 💬 Ask me about **MERN Stack, Backend Development, and Web Technologies**.
 - 📫 Reach me at: **srujanatsruju1718@gmail.com**
 - ⚡ I enjoy learning new technologies and building things that solve real-world problems.
-
+- 
 ---
 
 ## 🌐 Connect With Me
@@ -79,13 +78,6 @@
 </p>
 
 ---
-
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Srujan-A-T&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub trophies" />
-</p>
-
 ---
 
 ## 🚀 Featured Projects
@@ -122,7 +114,6 @@
 - Docker and Containerization
 - Backend Development
 - Core Computer Science Concepts
-- AI and Computer Vision
 
 ---
 
