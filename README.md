@@ -1,33 +1,135 @@
-<h1 align="center">Hi 👋, I'm Srujan A T</h1>
-<h3 align="center">A passionate Full Stack Developer</h3>
+# Hi 👋, I'm Srujan A T
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=srujanat&label=Profile%20views&color=0e75b6&style=flat" alt="srujanat" /> </p>
+<h3 align="center">Full Stack Developer | Aspiring Software Development Engineer</h3>
 
-- 🔭 I’m currently working on [railway-ai](https://github.com/Srujan-A-T/AI-Railway-Tracking-System-)
-
-- 🌱 I’m currently learning **Dockers,DSA,Core CS concepts**
-
-- 👯 I’m looking to collaborate on [railway-ai](https://github.com/Srujan-A-T/AI-Railway-Tracking-System-)
-
-- 🤝 I’m looking for help with [railway-ai](https://github.com/Srujan-A-T/AI-Railway-Tracking-System-)
-
-- 💬 Ask me about **Full Stack Development**
-
-- 📫 How to reach me **srujanatsruju1718@gmail.com**
-
-- ⚡ Fun fact **I am an Developer**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/srujan a t" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="srujan a t" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/srujan1718" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="srujan1718" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Full+Stack+Applications;Exploring+AI+%26+Computer+Vision;Learning+DSA+%26+Core+CS;Turning+Ideas+Into+Real+Projects" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Srujan-A-T&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Srujan-A-T?label=Followers&style=for-the-badge&color=blue" alt="GitHub followers" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=srujanat&show_icons=true&locale=en&layout=compact" alt="srujanat" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=srujanat&show_icons=true&locale=en" alt="srujanat" /></p>
+## 🚀 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=srujanat&" alt="srujanat" /></p>
+- 🎓 I'm an aspiring Software Development Engineer.
+- 💻 Passionate about Full Stack Development and problem-solving.
+- 🔭 Currently working on an **AI-powered Railway Track Monitoring System**.
+- 🌱 Currently learning **Docker, DSA, and Core Computer Science concepts**.
+- ☁️ Microsoft Azure AZ-104 Certified.
+- 👯 Open to collaborating on interesting Full Stack and AI projects.
+- 💬 Ask me about **MERN Stack, Backend Development, and Web Technologies**.
+- 📫 Reach me at: **srujanatsruju1718@gmail.com**
+- ⚡ I enjoy learning new technologies and building things that solve real-world problems.
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Srujan-A-T">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://leetcode.com/srujan1718/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="mailto:srujanatsruju1718@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
+---
+
+## 🛠️ Languages and Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css,bootstrap,tailwind,react,nodejs,express,mongodb,postgres,redis,docker,git,github,postman,figma,firebase,flask,opencv,matlab,selenium,azure&perline=8" alt="My technology stack" />
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Srujan-A-T&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srujan-A-T&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/repos/Srujan-A-T?style=for-the-badge&logo=github&label=Public%20Repositories" alt="Public repositories" />
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Srujan-A-T&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## 📈 Contribution Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Srujan-A-T&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Srujan-A-T&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub trophies" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. DSA – Data Structures and Algorithms
+**Technologies:** Python
+
+- Practicing data structures and algorithms.
+- Improving problem-solving and coding skills.
+
+[View Repository →](https://github.com/Srujan-A-T/DSA)
+
+### 2. Family Travel Tracker
+**Technologies:** EJS
+
+- A web-based family travel tracking project.
+- Exploring backend development and application functionality.
+
+[View Repository →](https://github.com/Srujan-A-T/Family-Travel-Tracker)
+
+### 3. Web Development
+**Technologies:** JavaScript
+
+- Exploring and implementing Full Stack Web Development concepts.
+- Building practical web development skills.
+
+[View Repository →](https://github.com/Srujan-A-T/web-development-)
+
+---
+
+## 💻 Currently Focusing On
+
+- Data Structures and Algorithms
+- Docker and Containerization
+- Backend Development
+- Core Computer Science Concepts
+- AI and Computer Vision
+
+---
+
+<p align="center">
+  <i>"Consistency is the key to becoming a better developer."</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+</p>
